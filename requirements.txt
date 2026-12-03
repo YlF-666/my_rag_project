@@ -1,0 +1,7 @@
+# RAG 问答系统依赖
+
+chromadb>=0.4.22                 # 向量数据库（本地持久化）
+openai>=1.3.0                    # 大模型调用（OpenAI 兼容接口，支持自定义 base_url）
+sentence-transformers>=2.2.0     # 本地嵌入模型（默认 all-MiniLM-L6-v2）
+langchain>=0.1.0                 # 可选：仅用到其中文本切分器，可精简
+langchain-text-splitters>=0.0.1  # 文档切分（RecursiveCharacterTextSplitter）
